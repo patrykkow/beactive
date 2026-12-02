@@ -6,7 +6,7 @@
 
 <p align="center">
   Android app for recording and analysing running and cycling workouts.<br>
-  Engineering thesis project – BEng in Computer Science, Wrocław 2024.
+  Engineering thesis project – BEng in Mobile Application Programming, WSB Merito University Wrocław, 2024.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 <p align="center"><sub>Screen designs made in Photoshop for the thesis. The implemented screens follow them in a simplified form; the UI is in Polish.</sub></p>
 
-BeActive records a workout with GPS, draws the route on Google Maps and keeps a history of workouts with statistics. The thesis, *Aplikacja umożliwiająca analizę treningów biegowych i rowerowych* (An application for analysing running and cycling workouts), covers a comparison with Strava, Endomondo, Komoot and Bikemap, the UI design and the implementation.
+BeActive records a workout with GPS, draws the route on Google Maps and keeps a history of workouts with statistics. The thesis, *Projekt i implementacja aplikacji mobilnej do monitorowania aktywności fizycznej użytkownika w środowisku Android* (Design and implementation of a mobile application for monitoring users' physical activity on Android), covers a comparison with Strava, Endomondo, Komoot and Bikemap, the UI design and the implementation.
 
 ## Features
 
